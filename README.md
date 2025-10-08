@@ -5,7 +5,7 @@
 [![Gitter](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/voxpupuli/puppet-r10k?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge)
 [![Puppet Forge Downloads](http://img.shields.io/puppetforge/dt/puppet/r10k.svg)](https://forge.puppetlabs.com/puppet/r10k)
 [![Puppet Forge Endorsement](https://img.shields.io/puppetforge/e/puppet/r10k.svg)](https://forge.puppetlabs.com/puppet/r10k)
-
+[![Apache-2 License](https://img.shields.io/github/license/voxpupuli/puppet-r10k.svg)](LICENSE)
 
 #### Table of Contents
 
@@ -297,6 +297,7 @@ This will remove the mcollective agent/application and ddl files from disk. This
 ## Webhook Support
 
 ![alt tag](https://gist.githubusercontent.com/acidprime/be25026c11a76bf3e7fb/raw/44df86181c3e5d14242a1b1f4281bf24e9c48509/webhook.gif)
+
 For version control systems that use web driven post-receive processes you can use the example webhook included in this module.
 When the webhook receives the post-receive event, it will synchronize environments on your puppet masters.
 These settings are all configurable for your specific use case, as shown below in these configuration examples.
